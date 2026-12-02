@@ -17,7 +17,7 @@ int main()
             }
         }
     }
-    for (int i = 1;i <= 24; i++){
+    for (int i = 1;i <= cnt + 1; i++){
         if (i % 6 == 0)
             printf("%d\n", sum[i-1]);
         else printf("%d ", sum[i-1]);
